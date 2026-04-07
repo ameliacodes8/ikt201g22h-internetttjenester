@@ -1,0 +1,32 @@
+﻿@model GuestbookEntry
+
+@{
+    ViewData["Title"] = "Guestbook";
+}
+
+<div class="container">
+    <h1 class="display-4">Guestbook</h1>
+
+
+    <form method="post">
+        <div class="form-group">
+            <label asp-for="Name">Name</label>
+            <input asp-for="Name" type="text" class="form-control">
+            <span asp-validation-for="Name" class="text-danger"></span>
+        </div>
+    
+        <div class="form-group mt-3">
+            <label asp-for="Title">Title</label>
+            <input asp-for="Title" type="text" class="form-control" minlength="5" data-val-minlength-min="5" maxlength="50">
+            <span asp-validation-for="Title" class="text-danger"></span>
+        </div>
+    
+        <div class="form-group mt-3">
+            <label asp-for="Message">Message</label>
+            <textarea asp-for="Message" class="form-control" rows="3" minlength="20" data-val-minlength-min="20" maxlength="200"></textarea>
+            <span asp-validation-for="Message" class="text-danger"></span>
+        </div>
+    
+        <button id="Submit" type="submit" class="btn btn-primary mt-4">Submit</button>
+    </form>
+</div>

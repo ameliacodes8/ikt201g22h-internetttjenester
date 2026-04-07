@@ -1,0 +1,21 @@
+﻿@model IEnumerable<GuestbookEntry>
+
+@{
+    ViewData["Title"] = "Guestbook";
+}
+
+<div class="container">
+    <h1 class="display-4">Guestbook entries</h1>
+    <a class="text-dark" asp-area="" asp-controller="Guestbook" asp-action="Add">Add</a>
+    
+        @foreach (var entry in Model)
+        {
+            <div class="card mt-3">
+                <div class="card-body">
+                    <h1>@entry.Title</h1>
+                    <p>@entry.Message</p>
+                    <small class="mt-3">Written by: <strong>@entry.Name</strong></small>
+                </div>
+            </div>
+        }
+</div>

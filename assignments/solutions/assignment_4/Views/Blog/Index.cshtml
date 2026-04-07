@@ -1,0 +1,17 @@
+﻿@using Microsoft.AspNetCore.Identity
+@using NuGet.Protocol
+@model IEnumerable<BlogPost>
+
+@{
+    ViewBag.Title = "Blog Posts:";
+    Layout = "_Layout";
+}
+
+<div class="container">
+    <h1 class="display-4">Blog entries</h1>
+
+    @foreach (var BlogPost in Model)
+    {
+        <partial name="_PostPartial" model="BlogPost"/>
+    }
+</div>

@@ -1,0 +1,11 @@
+﻿@model BlogPost
+
+<div class="card mt-3">
+    <div class="card-body">
+        <h1 class="Title">@Model.Title</h1>
+        <div class="Content">@Model.Content</div>
+        <div class="Summary">@Model.Summary</div>
+        <small class="Time">@Model.DateCreated.ToString("dd.MM.yyyy")</small>
+        <small><strong class="Nickname">@Model.User.Nickname</strong></small>
+    </div>
+</div>

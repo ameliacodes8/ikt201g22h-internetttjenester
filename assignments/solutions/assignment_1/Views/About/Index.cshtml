@@ -1,0 +1,93 @@
+﻿@{
+    ViewBag.Title = "About";
+    Layout = "_Layout";
+}
+
+<title>My Homepage</title>
+
+
+<h1 id="about-heading">Hello!</h1>
+
+<form method="post">
+    <div class="search-students-form">
+        <input type="search" class="form-control rounded" placeholder="Search for a student" aria-label="Search" aria-describedby="search-addon"/>
+    </div>
+    <button type="submit" class="btn btn-outline-primary">Search</button>
+</form>
+
+<div class="container">
+    <div class="row">
+        <div class="col-*-*">
+            <br/>
+            <h2> My name is Helga and I am a student at the <a href="https://www.uia.no">University of Agder</a>.</h2>
+            <br/>
+        </div>
+        <div class="col-*-*">
+            <img src="helga.jpg" alt="Picture of me">
+            <br/>
+        </div>
+        <div class="col-*-*">
+            <br/>
+            <h2> Following is a short Q&A on my studies: </h2>
+            <br/>
+        </div>
+        <div class="col-*-*">
+            <h3>Q: What are you studying?</h3>
+            <p>A: I am in my second year of <strong>Computer Engineer Bachelor's Degree</strong> </p>
+        </div>
+        <div class="col-*-*">
+            <h3>Q: Which courses are you taking?</h3>
+            <p>A: My current courses are: </p>
+            <div class="color-properties">
+                <ul>
+                    <li>IKT201 - Internettjenester</li>
+                    <li>IKT202 - Software Engineering</li>
+                    <li>IKT203 - Algoritmer og Datastrukturer</li>
+                    <li>FYS129 - Fysikk for IKT</li>
+                </ul>
+            </div>
+        </div>
+        <div class="col-*-*">
+            <h3>Q: Can you give us three reasons why you chose this degree?</h3>
+            <ol>
+                <li>I am <em>very interested</em> in computers and IT, the technology fascinates me</li>
+                <li>I have <em>always</em> wanted to learn programming</li>
+                <li>The degree will provide a <em> good possibility</em> of getting a <em>great job</em> when I am finished</li>
+            </ol>
+        </div>
+        <div class="col-*-*">
+            <h3>Q: Can you list your teachers for each subject?</h3>
+            <table class="table">
+              <thead>
+                <tr>
+                  <th scope="col">Subect</th>
+                  <th scope="col">First Name</th>
+                  <th scope="col">Last Name</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">IKT201</th>
+                  <td>Christian</td>
+                  <td>Auby</td>
+                </tr>
+                <tr>
+                  <th scope="row">IKT202</th>
+                  <td>Arne</td>
+                  <td>Wiklund</td>
+                </tr>
+                <tr>
+                  <th scope="row">IKT203</th>
+                  <td>Mohammad</td>
+                  <td>Payenda</td>
+                </tr>
+                <tr>
+                  <th scope="row">FYS129</th>
+                  <td>Thomas</td>
+                  <td>Gjesteland</td>
+                </tr>
+              </tbody>
+            </table>
+        </div>
+    </div>
+</div>

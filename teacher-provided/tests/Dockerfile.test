@@ -1,0 +1,30 @@
+FROM python:3.10-alpine
+
+# Install native dependencies
+RUN apk update && apk add \
+    build-base \
+    coreutils \
+    linux-headers
+
+# Setup Python virtual environment
+ENV VIRTUAL_ENV=/opt/venv
+RUN python -m venv $VIRTUAL_ENV
+ENV PATH="$VIRTUAL_ENV/bin:$PATH"
+
+# Install Python packages
+RUN python -m pip install --upgrade pip && pip install \
+    docker \
+    faker \
+    inflection \
+    pytest \
+    pytest-repeat \
+    pytest-xdist \
+    requests \
+    selenium==4.4.3
+
+WORKDIR /tests
+
+COPY *.py ./
+COPY solutions solutions
+
+ENTRYPOINT ["py.test", "--verbose" , "--color=yes"]

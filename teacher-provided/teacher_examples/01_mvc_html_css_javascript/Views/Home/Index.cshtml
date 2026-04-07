@@ -1,0 +1,54 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<h3>MVC with custom JavaScript and CSS</h3>
+
+<p>This example shows how to add JavaScript and CSS in two ways:</p>
+
+<ol>
+    <li>For all pages in the layout</li>
+    <li>For a specific page using sections</li>
+</ol>
+
+<p>
+    For option 1 see the existing entries in <i>Views/Shared/Layout.cshtml</i>.
+    CSS goes at the top, JavaScript at the bottom.
+</p>
+<p>
+    For option 2 see <i>Views/Home/Index.cshtml</i>.
+    A new section for CSS has been added at the top of the layout as there is no such section by default.
+</p>
+
+<h3>Automatically reload / recompile on change</h3>
+
+<p>
+    Tired of restarting the application when you change code? You can run the application with the <em>watch</em>
+    command to automatically update the browser with new changes. CSS and JS files are reloaded directly, while changes
+    to controllers and other files will trigger a recompilation followed by a browser refresh.
+</p>
+
+<ol>
+    <li>
+        Run the project from the command line:
+        <pre>dotnet watch run</pre>
+    </li>
+    <li>
+        Modify any .cs, .css or .js file and observe the changes become active automatically
+    </li>
+</ol>
+
+This method can't be combined easily with debugging, so if you need to use the debugger stop the command and start a
+debug session directly from Rider.
+
+@* Injects a new CSS file into the layout *@
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/custom.css"/>
+}
+
+@* Injects a new JavaScript file into the layout *@
+
+@section Scripts {
+    <script src="~/js/custom.js" asp-append-version="true"></script>
+}
